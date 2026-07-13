@@ -1,6 +1,7 @@
 # Azure Docker Nginx Project
 
 ## Project Overview
+<img width="1348" height="541" alt="image" src="https://github.com/user-attachments/assets/2e99af20-925b-4e8f-906e-af77df359343" />
 
 This project demonstrates how to deploy a Dockerized Nginx web server on an Azure Virtual Machine.
 
